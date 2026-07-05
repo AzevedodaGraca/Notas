@@ -1,59 +1,59 @@
 # Notas
 
-Um aplicativo de linha de comando em Dart para adicionar e listar notas simples.
+A simple command-line application in Dart for adding and listing notes.
 
-## Funcionalidades
+## Features
 
-- Adiciona notas pelo terminal
-- Lista todas as notas adicionadas
-- Possui menu interativo com opções numeradas
+- Adds notes from the terminal
+- Lists all saved notes
+- Includes an interactive menu with numbered options
 
-## Requisitos
+## Requirements
 
-- Dart SDK 3.11.5 ou superior
+- Dart SDK 3.11.5 or higher
 
-## Instalação
+## Installation
 
-1. Clone o repositório:
+1. Clone the repository:
 
 ```bash
 git clone https://github.com/AzevedodaGraca/Notas.git
 cd Notas
 ```
 
-2. Instale as dependências:
+2. Install the dependencies:
 
 ```bash
 dart pub get
 ```
 
-## Uso
+## Usage
 
-Execute o aplicativo com:
+Run the application with:
 
 ```bash
 dart run bin/notas.dart
 ```
 
-Você verá um menu com as opções:
+You will see a menu with the following options:
 
-1. Adicionar nota
-2. Listar notas
-3. Sair
+1. Add note
+2. List notes
+3. Exit
 
-Digite o número da opção desejada e pressione Enter.
+Enter the number of the desired option and press Enter.
 
-## Estrutura do projeto
+## Project structure
 
-- `bin/notas.dart` - código principal do aplicativo de linha de comando
-- `lib/` - código da biblioteca (atualmente vazio ou auxiliares)
-- `test/notas_test.dart` - teste unitário de exemplo
-- `pubspec.yaml` - configurações e dependências do projeto
+- `bin/notas.dart` - main source code for the command-line application
+- `lib/` - library code (currently empty or for helpers)
+- `test/notas_test.dart` - example unit test
+- `pubspec.yaml` - project configuration and dependencies
 
-## Contribuições
+## Contributions
 
-Contribuições são bem-vindas! Abra issues ou pull requests para sugerir melhorias.
+Contributions are welcome! Open issues or pull requests to suggest improvements.
 
-## Licença
+## License
 
-Este projeto pode ser distribuído livremente.
+This project can be distributed freely.
